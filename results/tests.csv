@@ -1,0 +1,21 @@
+﻿variant,case,expected,actual,pass
+Ascon-Mac,金額改成十倍,invalid,invalid,True
+Ascon-Mac,收款人改為 Carol,invalid,invalid,True
+Ascon-Mac,更改交易編號，沿用原標籤,invalid,invalid,True
+Ascon-Mac,錯誤金鑰,invalid,invalid,True
+Ascon-Mac,只驗 MAC，首次送達,accept,accept,True
+Ascon-Mac,只驗 MAC，原樣重送,accept,accept,True
+Ascon-Mac,驗 MAC 並查編號，首次送達,accept,accept,True
+Ascon-Mac,驗 MAC 並查編號，原樣重送,duplicate,duplicate,True
+Ascon-Mac,同額新交易，編號及標籤皆更新,accept,accept,True
+Ascon-Mac,清空編號紀錄後重送原交易,accept,accept,True
+Ascon-Maca,金額改成十倍,invalid,invalid,True
+Ascon-Maca,收款人改為 Carol,invalid,invalid,True
+Ascon-Maca,更改交易編號，沿用原標籤,invalid,invalid,True
+Ascon-Maca,錯誤金鑰,invalid,invalid,True
+Ascon-Maca,只驗 MAC，首次送達,accept,accept,True
+Ascon-Maca,只驗 MAC，原樣重送,accept,accept,True
+Ascon-Maca,驗 MAC 並查編號，首次送達,accept,accept,True
+Ascon-Maca,驗 MAC 並查編號，原樣重送,duplicate,duplicate,True
+Ascon-Maca,同額新交易，編號及標籤皆更新,accept,accept,True
+Ascon-Maca,清空編號紀錄後重送原交易,accept,accept,True

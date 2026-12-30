@@ -1,0 +1,25 @@
+test_Ascon_Mac_01_changed_amount (test_transfers.TransferTest.test_Ascon_Mac_01_changed_amount) ... ok
+test_Ascon_Mac_02_changed_recipient (test_transfers.TransferTest.test_Ascon_Mac_02_changed_recipient) ... ok
+test_Ascon_Mac_03_changed_id (test_transfers.TransferTest.test_Ascon_Mac_03_changed_id) ... ok
+test_Ascon_Mac_04_wrong_key (test_transfers.TransferTest.test_Ascon_Mac_04_wrong_key) ... ok
+test_Ascon_Mac_05_mac_first (test_transfers.TransferTest.test_Ascon_Mac_05_mac_first) ... ok
+test_Ascon_Mac_06_mac_repeat (test_transfers.TransferTest.test_Ascon_Mac_06_mac_repeat) ... ok
+test_Ascon_Mac_07_id_first (test_transfers.TransferTest.test_Ascon_Mac_07_id_first) ... ok
+test_Ascon_Mac_08_id_repeat (test_transfers.TransferTest.test_Ascon_Mac_08_id_repeat) ... ok
+test_Ascon_Mac_09_new_payment (test_transfers.TransferTest.test_Ascon_Mac_09_new_payment) ... ok
+test_Ascon_Mac_10_empty_log (test_transfers.TransferTest.test_Ascon_Mac_10_empty_log) ... ok
+test_Ascon_Maca_01_changed_amount (test_transfers.TransferTest.test_Ascon_Maca_01_changed_amount) ... ok
+test_Ascon_Maca_02_changed_recipient (test_transfers.TransferTest.test_Ascon_Maca_02_changed_recipient) ... ok
+test_Ascon_Maca_03_changed_id (test_transfers.TransferTest.test_Ascon_Maca_03_changed_id) ... ok
+test_Ascon_Maca_04_wrong_key (test_transfers.TransferTest.test_Ascon_Maca_04_wrong_key) ... ok
+test_Ascon_Maca_05_mac_first (test_transfers.TransferTest.test_Ascon_Maca_05_mac_first) ... ok
+test_Ascon_Maca_06_mac_repeat (test_transfers.TransferTest.test_Ascon_Maca_06_mac_repeat) ... ok
+test_Ascon_Maca_07_id_first (test_transfers.TransferTest.test_Ascon_Maca_07_id_first) ... ok
+test_Ascon_Maca_08_id_repeat (test_transfers.TransferTest.test_Ascon_Maca_08_id_repeat) ... ok
+test_Ascon_Maca_09_new_payment (test_transfers.TransferTest.test_Ascon_Maca_09_new_payment) ... ok
+test_Ascon_Maca_10_empty_log (test_transfers.TransferTest.test_Ascon_Maca_10_empty_log) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.060s
+
+OK

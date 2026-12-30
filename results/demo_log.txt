@@ -1,0 +1,22 @@
+Alice -> Bob | TWD 1000 | ID T001
+Ascon-Mac    amount changed         invalid    PASS
+Ascon-Mac    recipient changed      invalid    PASS
+Ascon-Mac    id changed             invalid    PASS
+Ascon-Mac    wrong key              invalid    PASS
+Ascon-Mac    MAC only: first        accept     PASS
+Ascon-Mac    MAC only: repeated     accept     PASS
+Ascon-Mac    MAC + ID: first        accept     PASS
+Ascon-Mac    MAC + ID: repeated     duplicate  PASS
+Ascon-Mac    new payment            accept     PASS
+Ascon-Mac    empty ID log           accept     PASS
+Ascon-Maca   amount changed         invalid    PASS
+Ascon-Maca   recipient changed      invalid    PASS
+Ascon-Maca   id changed             invalid    PASS
+Ascon-Maca   wrong key              invalid    PASS
+Ascon-Maca   MAC only: first        accept     PASS
+Ascon-Maca   MAC only: repeated     accept     PASS
+Ascon-Maca   MAC + ID: first        accept     PASS
+Ascon-Maca   MAC + ID: repeated     duplicate  PASS
+Ascon-Maca   new payment            accept     PASS
+Ascon-Maca   empty ID log           accept     PASS
+20/20 checks passed. Open runs/latest/report.html
