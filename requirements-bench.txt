@@ -1,0 +1,2 @@
+# Optional, only for plotting. The benchmark uses Python timeit.
+matplotlib>=3.7,<4
