@@ -11,7 +11,7 @@
 
 - **作者**　陳玉綺
 - **報告**　[Ascon-MAC 期末技術報告](docs/Ascon-MAC.pdf)
-- **影片**　[Ascon-MAC 期末成果展示（5 分鐘）](https://youtu.be/pz5YwtXalsA)
+- **影片**　[Ascon-MAC 期末成果展示（5 分鐘）](https://youtu.be/FCdF7FhhACk?si=UaTmffyNY-JkNYUE)
 - **實驗**　[Colab 筆記本](docs/Ascon-MAC.ipynb)　[功能測試](results/tests.csv)　[效能數據](results/summary.csv)
 
 ## 1. 研究目的
