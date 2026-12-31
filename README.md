@@ -10,8 +10,8 @@
 > ⚠️ 本專題僅模擬交易，沒有實際扣款。20 項測試均符合預期，只能說明已測情境的程式行為，不能作為密碼安全性證明。
 
 - **作者**　陳玉綺
-- **報告**　[Ascon-MAC 期末技術報告（PDF，10 頁）](docs/Ascon-MAC.pdf)
-- **影片**　待補上 5 分鐘成果展示連結
+- **報告**　[Ascon-MAC 期末技術報告](docs/Ascon-MAC.pdf)
+- **影片**　[Ascon-MAC 期末成果展示（5 分鐘）](https://youtu.be/pz5YwtXalsA)
 - **實驗**　[Colab 筆記本](docs/Ascon-MAC.ipynb)　[功能測試](results/tests.csv)　[效能數據](results/summary.csv)
 
 ## 1. 研究目的
